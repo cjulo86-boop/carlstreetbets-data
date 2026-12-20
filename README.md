@@ -1,3 +1,3 @@
-# carlstreetbets-data
+# Data feed
 
-Model picks feed for carlstreetbets.com. Updated hourly by a scheduled task.
+Picks feed. Updated hourly by a scheduled task.
