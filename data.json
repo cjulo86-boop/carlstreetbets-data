@@ -1,8 +1,8 @@
 [
-{"_type":"meta","as_of":"2026-12-20T00:51:37Z"},
+{"_type":"meta","as_of":"2026-12-20T01:51:50Z"},
 {"base_as_of":"2026-12-06T23:59:59-06:00","base_losses":29,"base_pushes":2,"base_units_profit":9.48,"base_units_risked":26.5,"base_wins":33,"last_checkin":"2026-12-17T13:33:00-06:00","name":"CFB Saturday Reaper","_type":"model","_id":"CFB"},
 {"last_checkin":"2026-12-19T22:10:00+00:00","name":"NBA Sentinel","_type":"model","_id":"NBA"},
-{"last_checkin":"2026-12-20T00:26:00Z","name":"NCAA Rainmaker","_type":"model","_id":"NCAAB"},
+{"last_checkin":"2026-12-20T01:27:00Z","name":"NCAA Rainmaker","_type":"model","_id":"NCAAB"},
 {"last_checkin":"2026-12-19T23:06:10Z","name":"NFL Apex Predator","_type":"model","_id":"NFL"},
 {"last_checkin":"2026-12-19T23:39:00Z","name":"NHL Merciless","_type":"model","_id":"NHL"},
 {"book":"BetMGM","final_score":"POR 136, LAL 129","game":"Portland Trail Blazers @ Los Angeles Lakers","game_time":"2026-10-27T22:10:00-05:00","market":"player prop","model":"NBA","odds":-220,"pick":"Collin Sexton Under 1.5 threes","posted_at":"2026-10-28T01:30:24+00:00","result_units":0.45,"settled_at":"2026-10-28T18:10:00+00:00","status":"win","units":1,"_type":"pick","_id":"NBA-20261027-sexton-u1p5-3pm"},
