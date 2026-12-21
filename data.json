@@ -1,8 +1,8 @@
 [
-{"_type":"meta","as_of":"2026-12-21T18:51:48Z"},
+{"_type":"meta","as_of":"2026-12-21T19:51:51Z"},
 {"base_as_of":"2026-12-06T23:59:59-06:00","base_losses":29,"base_pushes":2,"base_units_profit":9.48,"base_units_risked":26.5,"base_wins":33,"last_checkin":"2026-12-17T13:33:00-06:00","name":"CFB Saturday Reaper","_type":"model","_id":"CFB"},
 {"last_checkin":"2026-12-21T13:16:00+00:00","name":"NBA Sentinel","_type":"model","_id":"NBA"},
-{"last_checkin":"2026-12-21T18:05:00Z","name":"NCAA Rainmaker","_type":"model","_id":"NCAAB"},
+{"last_checkin":"2026-12-21T19:06:00Z","name":"NCAA Rainmaker","_type":"model","_id":"NCAAB"},
 {"last_checkin":"2026-12-21T14:10:38Z","name":"NFL Apex Predator","_type":"model","_id":"NFL"},
 {"last_checkin":"2026-12-21T18:40:00Z","name":"NHL Merciless","_type":"model","_id":"NHL"},
 {"book":"BetMGM","final_score":"POR 136, LAL 129","game":"Portland Trail Blazers @ Los Angeles Lakers","game_time":"2026-10-27T22:10:00-05:00","market":"player prop","model":"NBA","odds":-220,"pick":"Collin Sexton Under 1.5 threes","posted_at":"2026-10-28T01:30:24+00:00","result_units":0.45,"settled_at":"2026-10-28T18:10:00+00:00","status":"win","units":1,"_type":"pick","_id":"NBA-20261027-sexton-u1p5-3pm"},
@@ -211,6 +211,7 @@
 {"book":"FanDuel","game":"Detroit Mercy @ Michigan","game_time":"2026-12-21T15:00:00-06:00","market":"1H team total","model":"NCAAB","odds":-113,"pick":"Detroit Mercy 1H Team Total Over 28.5","posted_at":"2026-12-21T18:04:35Z","status":"pending","units":0.5,"_type":"pick","_id":"NCAAB-20261221-detroit-mercy-1htt-over-28p5"},
 {"book":"FanDuel","game":"South Carolina Upstate @ Miami","game_time":"2026-12-21T12:00:00-06:00","market":"1H team total","model":"NCAAB","odds":-104,"pick":"South Carolina Upstate 1H Team Total Over 24.5","posted_at":"2026-12-21T15:07:09Z","status":"pending","units":0.5,"_type":"pick","_id":"NCAAB-20261221-south-carolina-upstate-1htt-over-24p5"},
 {"book":"DraftKings","game":"Tulsa vs San Francisco","game_time":"2026-12-21T15:00:00-06:00","market":"spread","model":"NCAAB","odds":-109,"pick":"Tulsa -3.5","posted_at":"2026-12-21T18:04:35Z","status":"pending","units":0.5,"_type":"pick","_id":"NCAAB-20261221-tulsa-m3p5"},
+{"book":"DraftKings","game":"Milwaukee @ Vanderbilt","game_time":"2026-12-21T16:00:00-06:00","market":"spread","model":"NCAAB","odds":-112,"pick":"Vanderbilt -31.5","posted_at":"2026-12-21T19:04:53Z","status":"pending","units":0.5,"_type":"pick","_id":"NCAAB-20261221-vanderbilt-m31p5"},
 {"book":"DraftKings","final_score":"PIT 24, CLE 27","game":"Steelers @ Browns","game_time":"2026-10-01T19:15:00-05:00","market":"player prop","model":"NFL","odds":-128,"pick":"Patrick Queen Under 8.5 tackles + assists","posted_at":"2026-09-30T19:55:44-05:00","result_units":0.3906,"settled_at":"2026-12-17T19:37:23Z","status":"win","units":0.5,"_type":"pick","_id":"NFL-20261001-patrick-queen-under-8p5"},
 {"book":"DraftKings","final_score":"DEN 14, SF 24","game":"Broncos @ 49ers","game_time":"2026-10-04T15:25:00-05:00","market":"player prop","model":"NFL","odds":107,"pick":"Brandon Jones Under 6.5 tackles + assists","posted_at":"2026-10-03T17:58:31-05:00","result_units":-0.5,"settled_at":"2026-12-17T19:37:23Z","status":"loss","units":0.5,"_type":"pick","_id":"NFL-20261004-brandon-jones-under-6p5"},
 {"book":"DraftKings","final_score":"JAX 22, CIN 17","game":"Jaguars @ Bengals","game_time":"2026-10-04T12:00:00-05:00","market":"player prop","model":"NFL","odds":-111,"pick":"Demetrius Knight Jr. Under 8.5 tackles + assists","posted_at":"2026-10-03T17:48:33-05:00","result_units":0.4505,"settled_at":"2026-12-17T19:37:23Z","status":"win","units":0.5,"_type":"pick","_id":"NFL-20261004-demetrius-knight-jr-under-8p5"},
