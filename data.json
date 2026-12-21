@@ -1,5 +1,5 @@
 [
-{"_type":"meta","as_of":"2026-12-21T15:51:47Z"},
+{"_type":"meta","as_of":"2026-12-21T16:51:49Z"},
 {"base_as_of":"2026-12-06T23:59:59-06:00","base_losses":29,"base_pushes":2,"base_units_profit":9.48,"base_units_risked":26.5,"base_wins":33,"last_checkin":"2026-12-17T13:33:00-06:00","name":"CFB Saturday Reaper","_type":"model","_id":"CFB"},
 {"last_checkin":"2026-12-21T13:16:00+00:00","name":"NBA Sentinel","_type":"model","_id":"NBA"},
 {"last_checkin":"2026-12-21T15:08:00Z","name":"NCAA Rainmaker","_type":"model","_id":"NCAAB"},
