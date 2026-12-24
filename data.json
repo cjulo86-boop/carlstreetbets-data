@@ -1,7 +1,7 @@
 [
-{"_type":"meta","as_of":"2026-12-23T23:51:46Z"},
+{"_type":"meta","as_of":"2026-12-24T00:51:49Z"},
 {"base_as_of":"2026-12-06T23:59:59-06:00","base_losses":29,"base_pushes":2,"base_units_profit":9.48,"base_units_risked":26.5,"base_wins":33,"last_checkin":"2026-12-23T18:20:49Z","name":"CFB Saturday Reaper","_type":"model","_id":"CFB"},
-{"last_checkin":"2026-12-23T22:21:00+00:00","name":"NBA Sentinel","_type":"model","_id":"NBA"},
+{"last_checkin":"2026-12-24T00:12:00+00:00","name":"NBA Sentinel","_type":"model","_id":"NBA"},
 {"last_checkin":"2026-12-23T23:07:30Z","name":"NCAA Rainmaker","_type":"model","_id":"NCAAB"},
 {"last_checkin":"2026-12-21T23:00:55Z","name":"NFL Apex Predator","_type":"model","_id":"NFL"},
 {"last_checkin":"2026-12-23T14:10:00Z","name":"NHL Merciless","_type":"model","_id":"NHL"},
@@ -168,6 +168,7 @@
 {"book":"FanDuel","final_score":"DAL 128, GSW 118","game":"Dallas Mavericks @ Golden State Warriors","game_time":"2026-12-22T21:40:00-06:00","market":"player prop","model":"NBA","odds":-115,"pick":"Brandin Podziemski Under 27.5 PRA","posted_at":"2026-12-23T01:33:54+00:00","result_units":-0.5,"settled_at":"2026-12-23T13:11:56+00:00","status":"loss","units":0.5,"_type":"pick","_id":"NBA-20261222-podziemski-u27p5-pra"},
 {"book":"DraftKings","final_score":"DET 127, OKC 117","game":"Detroit Pistons @ Oklahoma City Thunder","game_time":"2026-12-22T19:10:00-06:00","market":"player prop","model":"NBA","odds":-158,"pick":"Nikola Topic Under 2.5 rebounds","posted_at":"2026-12-22T22:07:45+00:00","result_units":0.32,"settled_at":"2026-12-23T13:11:56+00:00","status":"win","units":0.5,"_type":"pick","_id":"NBA-20261222-topic-u2p5-reb"},
 {"book":"BetMGM","game":"Oklahoma City Thunder @ New Orleans Pelicans","game_time":"2026-12-23T19:10:00-06:00","market":"player prop","model":"NBA","odds":-110,"pick":"Jalen Green Over 7.5 R+A","posted_at":"2026-12-23T22:17:44+00:00","status":"pending","units":0.5,"_type":"pick","_id":"NBA-20261223-green-o7p5-ra"},
+{"book":"DraftKings","game":"Dallas Mavericks @ Sacramento Kings","game_time":"2026-12-23T21:10:00-06:00","market":"player prop","model":"NBA","odds":-137,"pick":"Caleb Martin Under 1.5 threes","posted_at":"2026-12-24T00:06:40+00:00","status":"pending","units":0.5,"_type":"pick","_id":"NBA-20261223-martin-u1p5-3pm"},
 {"book":"DraftKings","game":"Charlotte Hornets @ Orlando Magic","game_time":"2026-12-23T18:10:00-06:00","market":"player prop","model":"NBA","odds":-114,"pick":"Nikola Vucevic Under 7.5 rebounds","posted_at":"2026-12-23T22:07:04+00:00","status":"pending","units":0.5,"_type":"pick","_id":"NBA-20261223-vucevic-u7p5-reb"},
 {"book":"FanDuel","final_score":"Lamar 81, Abilene Christian 83","game":"Lamar @ Abilene Christian","game_time":"2026-11-07T13:00:00-06:00","market":"total","model":"NCAAB","odds":-105,"pick":"Under 166.5","posted_at":"2026-11-07T17:00:44Z","result_units":0.95,"settled_at":"2026-12-17T19:28:21Z","status":"win","units":1,"_type":"pick","_id":"NCAAB-20261107-abilene-christian-under-166p5"},
 {"book":"FanDuel","final_score":"UT Martin 74, IU Indianapolis 75","game":"UT Martin @ IU Indianapolis","game_time":"2026-11-07T16:00:00-06:00","market":"total","model":"NCAAB","odds":-105,"pick":"Under 168.5","posted_at":"2026-11-07T20:00:46Z","result_units":0.95,"settled_at":"2026-12-17T19:28:21Z","status":"win","units":1,"_type":"pick","_id":"NCAAB-20261107-iu-indianapolis-under-168p5"},
