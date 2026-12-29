@@ -1,7 +1,7 @@
 [
-{"_type":"meta","as_of":"2026-12-29T00:51:53Z"},
+{"_type":"meta","as_of":"2026-12-29T01:51:51Z"},
 {"base_as_of":"2026-12-06T23:59:59-06:00","base_losses":29,"base_pushes":2,"base_units_profit":9.48,"base_units_risked":26.5,"base_wins":33,"last_checkin":"2026-12-27T15:01:12Z","name":"CFB Saturday Reaper","_type":"model","_id":"CFB"},
-{"last_checkin":"2026-12-28T22:41:00Z","name":"NBA Sentinel","_type":"model","_id":"NBA"},
+{"last_checkin":"2026-12-29T01:42:00Z","name":"NBA Sentinel","_type":"model","_id":"NBA"},
 {"last_checkin":"2026-12-29T00:06:00Z","name":"NCAA Rainmaker","_type":"model","_id":"NCAAB"},
 {"last_checkin":"2026-12-28T23:00:46Z","name":"NFL Apex Predator","_type":"model","_id":"NFL"},
 {"last_checkin":"2026-12-28T23:42:00Z","name":"NHL Merciless","_type":"model","_id":"NHL"},
@@ -185,6 +185,7 @@
 {"book":"FanDuel","final_score":"ATL 96, SAS 132","game":"Atlanta Hawks @ San Antonio Spurs","game_time":"2026-12-27T18:10:00-06:00","market":"player prop","model":"NBA","odds":-120,"pick":"Luke Kornet Under 6.5 rebounds","posted_at":"2026-12-27T21:13:23+00:00","result_units":0.42,"settled_at":"2026-12-28T13:13:25+00:00","status":"win","units":0.5,"_type":"pick","_id":"NBA-20261227-kornet-u6p5-reb"},
 {"book":"BetMGM","final_score":"OKC 119, HOU 102","game":"Oklahoma City Thunder @ Houston Rockets","game_time":"2026-12-27T14:40:00-06:00","market":"player prop","model":"NBA","odds":-110,"pick":"Jared McCain Under 23.5 P+A","posted_at":"2026-12-27T18:33:48+00:00","result_units":-0.5,"settled_at":"2026-12-28T13:13:25+00:00","status":"loss","units":0.5,"_type":"pick","_id":"NBA-20261227-mccain-u23p5-pa"},
 {"book":"FanDuel","final_score":"IND 102, DEN 125","game":"Indiana Pacers @ Denver Nuggets","game_time":"2026-12-27T19:10:00-06:00","market":"player prop","model":"NBA","odds":-114,"pick":"Andrew Nembhard Under 25.5 P+A","posted_at":"2026-12-27T21:16:19+00:00","result_units":0.44,"settled_at":"2026-12-28T13:13:25+00:00","status":"win","units":0.5,"_type":"pick","_id":"NBA-20261227-nembhard-u25p5-pa"},
+{"book":"BetMGM","game":"Minnesota Timberwolves @ Denver Nuggets","game_time":"2026-12-28T21:40:00-06:00","market":"player prop","model":"NBA","odds":-120,"pick":"Kris Dunn Under 9.5 P+A","posted_at":"2026-12-29T01:33:57+00:00","status":"pending","units":0.5,"_type":"pick","_id":"NBA-20261228-dunn-u9p5-pa"},
 {"book":"Caesars","game":"Golden State Warriors @ Phoenix Suns","game_time":"2026-12-28T20:10:00-06:00","market":"player prop","model":"NBA","odds":-114,"pick":"Brandin Podziemski Under 2.5 threes","posted_at":"2026-12-28T22:38:39+00:00","status":"pending","units":0.5,"_type":"pick","_id":"NBA-20261228-podziemski-u2p5-3pm"},
 {"book":"BetMGM","game":"New Orleans Pelicans @ Toronto Raptors","game_time":"2026-12-28T18:40:00-06:00","market":"player prop","model":"NBA","odds":-150,"pick":"Jamal Shead Over 0.5 threes","posted_at":"2026-12-28T22:33:44+00:00","status":"pending","units":0.5,"_type":"pick","_id":"NBA-20261228-shead-o0p5-3pm"},
 {"book":"FanDuel","final_score":"Lamar 81, Abilene Christian 83","game":"Lamar @ Abilene Christian","game_time":"2026-11-07T13:00:00-06:00","market":"total","model":"NCAAB","odds":-105,"pick":"Under 166.5","posted_at":"2026-11-07T17:00:44Z","result_units":0.95,"settled_at":"2026-12-17T19:28:21Z","status":"win","units":1,"_type":"pick","_id":"NCAAB-20261107-abilene-christian-under-166p5"},
